@@ -13,7 +13,11 @@
 function register_hello_world_widget( $widgets_manager ) {
 
 	require_once( __DIR__ . '/widgets/heading_widget.php' );
+	require_once( __DIR__ . '/widgets/repeater_control.php' );
+
+
     $widgets_manager->register( new \MAK_CORE_Heading_Widget() );
+    $widgets_manager->register( new \MAK_CORE_Repeater_Control() );
 
 
 }
